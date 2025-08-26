@@ -2,7 +2,6 @@ package ma.formations.fahdmarketplace.Entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
-import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
@@ -12,14 +11,17 @@ import java.util.Objects;
 @Embeddable // Marks this class as an embeddable value type (used for composite keys)
 @Data
 @NoArgsConstructor
-@AllArgsConstructor
 public class UserFavoriteAnnonceId implements Serializable {
-
     @Column(name = "user_id", nullable = false)
     private Long userId;
 
     @Column(name = "annonce_id", nullable = false)
     private Long annonceId;
+
+    public UserFavoriteAnnonceId(Long userId, Long annonceId) {
+        this.userId = userId;
+        this.annonceId = annonceId;
+    }
 
     // --- Override equals() and hashCode() ---
     // These are essential for JPA to correctly identify and manage entities
@@ -38,13 +40,5 @@ public class UserFavoriteAnnonceId implements Serializable {
     @Override
     public int hashCode() {
         return Objects.hash(userId, annonceId);
-    }
-
-    public UserFavoriteAnnonceId() {
-    }
-
-    public UserFavoriteAnnonceId(Long userId, Long annonceId) {
-        this.userId = userId;
-        this.annonceId = annonceId;
     }
 }

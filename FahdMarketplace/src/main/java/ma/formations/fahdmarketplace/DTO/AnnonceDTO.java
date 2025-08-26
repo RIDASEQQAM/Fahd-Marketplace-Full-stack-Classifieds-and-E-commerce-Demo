@@ -68,38 +68,6 @@ public class AnnonceDTO {
 
 
 
-    public AnnonceDTO(Long id, String titre, String description, BigDecimal prix, Integer quantiteStock, String imageUrl, LocalDateTime dateCreation, LocalDateTime dateModification, String statut, UtilisateurDTO vendeur, CategorieDTO categorie, Long views, BigDecimal rating, Integer ratingCount, Integer quantitySold, LocalDateTime lastViewed, Boolean isFeatured, LocalDateTime boostExpiry, String formattedPrix, String postedAgo, String categorieNom, String formattedRating, String viewsDisplay, Boolean isFavorite, Boolean isCurrentlyFeatured, String popularityStatus, Double engagementRate) {
-        this.id = id;
-        this.titre = titre;
-        this.description = description;
-        this.prix = prix;
-        this.quantiteStock = quantiteStock;
-        this.imageUrl = imageUrl;
-        this.dateCreation = dateCreation;
-        this.dateModification = dateModification;
-        this.statut = statut;
-        this.vendeur = vendeur;
-        this.categorie = categorie;
-        this.views = views;
-        this.rating = rating;
-        this.ratingCount = ratingCount;
-        this.quantitySold = quantitySold;
-        this.lastViewed = lastViewed;
-        this.isFeatured = isFeatured;
-        this.boostExpiry = boostExpiry;
-        this.formattedPrix = formattedPrix;
-        this.postedAgo = postedAgo;
-        this.categorieNom = categorieNom;
-        this.formattedRating = formattedRating;
-        this.viewsDisplay = viewsDisplay;
-        this.isFavorite = isFavorite;
-        this.isCurrentlyFeatured = isCurrentlyFeatured;
-        this.popularityStatus = popularityStatus;
-        this.engagementRate = engagementRate;
-    }
-
-    public AnnonceDTO() {
-    }
 
     // --- Utility Methods for Computed Fields ---
 
